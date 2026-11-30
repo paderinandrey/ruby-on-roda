@@ -96,7 +96,7 @@ group :development, :test do
   gem 'rack-attack'
 
   # Redis is an in-memory database that persists on disk.
-  gem 'redis', '6.0.0'
+  gem 'redis', '6.1.1'
 end
 
 group :development do
